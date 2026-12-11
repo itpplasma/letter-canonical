@@ -630,5 +630,67 @@ Field line equations (now for psi, theta, phi order and opposite sign in
 
 \end_layout
 
+\begin_layout Standard
+Where do they come from?
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{align*}
+L & =p_{\varphi}\dot{\varphi}+p_{\vartheta}(\v x,p_{\varphi})\dot{\vartheta}-H(\v x,p_{\varphi})\\
+H & =\frac{mv_{\parallel}^{\,2}(\v x,p_{\varphi})}{2}+J_{\perp}\omega_{c}(\v x)\\
+v_{\parallel}(\v x,p_{\varphi}) & =\frac{B}{mB_{\varphi}}\left(p_{\varphi}-\frac{e}{c}A_{\varphi}\right)
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+-\frac{\d L}{\d r} & =-\difp{p_{\vartheta}}r\dot{\vartheta}+\difp Hr=0\\
+\frac{\d}{\d t}\difp L{\dot{\varphi}}-\frac{\d L}{\d\varphi} & =\dot{p}_{\varphi}-\difp{p_{\vartheta}}{\varphi}\dot{\vartheta}+\difp H{\varphi}=0\\
+\frac{\d}{\d t}\difp L{\dot{\vartheta}}-\frac{\d L}{\d\vartheta} & =\dot{r}\difp{p_{\vartheta}}r+\dot{\varphi}\difp{p_{\vartheta}}{\varphi}+\difp H{\vartheta}=0\\
+-\frac{\d L}{\d p_{\varphi}} & =\dot{\varphi}+\difp H{p_{\varphi}}=0\\
+\end{align*}
+
+\end_inset
+
+Limit 
+\begin_inset Formula $\varepsilon=m/e\rightarrow0$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{align*}
+v_{\parallel}(\v x,p_{\varphi}) & =\frac{B}{B_{\varphi}}\left(\frac{p_{\varphi}}{m}-\varepsilon^{-1}\frac{e}{mc}A_{\varphi}\right)\rightarrow-\varepsilon^{-1}\frac{B}{B_{\varphi}}\frac{e}{mc}A_{\varphi}+\mathcal{O}(1)\\
+H & =\frac{m}{2}\varepsilon^{-2}\frac{B^{2}}{B_{\varphi}^{\,2}}\frac{e^{2}}{m^{2}c^{2}}A_{\varphi}^{\,2}+J_{\perp}\varepsilon^{-1}\frac{eB}{mc}
+\end{align*}
+
+\end_inset
+
+Non-canonical with vpar
+\begin_inset Formula 
+\begin{align*}
+L & =\varepsilon^{-1}\frac{e}{c}A_{\varphi}\dot{\varphi}+\varepsilon^{-1}\frac{e}{c}A_{\vartheta}\dot{\vartheta}-H\\
+H & =\frac{mv_{\parallel}^{\,2}}{2}+J_{\perp}\varepsilon^{-1}\omega_{c}(\v x)
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{align*}
+\frac{\d}{\d t}\difp L{\dot{\varphi}}-\difp L{\varphi} & =\frac{e}{c}\left(A_{\varphi}-\dot{\varphi}\difp{A_{\varphi}}{\varphi}-\dot{\vartheta}\difp{A_{\vartheta}}{\varphi}\right)\\
+\frac{\d}{\d t}\difp L{\dot{\vartheta}}-\difp L{\vartheta} & =\frac{e}{c}\left(A_{\vartheta}-\dot{\varphi}\difp{A_{\varphi}}{\vartheta}-\dot{\vartheta}\difp{A_{\vartheta}}{\vartheta}\right)
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
 \end_body
 \end_document
