@@ -83,7 +83,7 @@ module magfie_tok
     subroutine perturb_afield(self, R, phi, Z, AR, Aphi, AZ)
         class(tok_field_t), intent(in) :: self
         real(dp), intent(in) :: R, phi, Z
-        real(dp), intent(out) :: AR, Aphi, AZ
+        real(dp), intent(inout) :: AR, Aphi, AZ
 
         real(dp) :: theta
         complex(8) :: expfac, ARmn, Aphimn, AZmn
